@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="color-scheme" content="only light">
 <title>OmnisVibe — Human · AI · Butterfly Effect</title>
 <meta name="description" content="OmnisVibe is a living archive of articles, audio, avatars, clothing, and worlds exploring consciousness, AI, water, sacred design, and the future of human culture.">
 <meta property="og:title" content="OmnisVibe — Human · AI · Butterfly Effect">
@@ -16,7 +17,7 @@
 <style>
 /* ── RESET & ROOT ── */
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
+:root{color-scheme:only light;
   --g1:#f8f6f3;--g2:#f0ece6;--g3:#dedad3;
   --g4:#b5b0a8;--g5:#8a8680;--g6:#585450;
   --g7:#312e2b;--g8:#1e1b18;--g9:#0e0c0a;
@@ -278,9 +279,16 @@ nav.dark .si:hover{color:var(--g1)}
 .av-status{font-family:'Space Mono',monospace;font-size:.46rem;letter-spacing:.1em;color:var(--g4);margin-top:.2rem;text-align:center;position:relative;z-index:1}
 
 /* ── GALLERY ── */
-.gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--g3);border:.5px solid var(--g3)}
+.gallery-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:1px;background:var(--g3);border:.5px solid var(--g3)}
 .gallery-slot{background:var(--g2);aspect-ratio:4/5;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;padding:2rem;text-align:center;transition:background .3s;cursor:default}
 .gallery-slot:hover{background:var(--g3)}
+.gallery-slot.filled{padding:0;position:relative;overflow:hidden;cursor:pointer}
+.gallery-slot.filled img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .6s ease,filter .6s ease;filter:grayscale(.15)}
+.gallery-slot.filled:hover img{transform:scale(1.04);filter:grayscale(0)}
+.gallery-slot .caption{position:absolute;left:0;right:0;bottom:0;padding:1.4rem;text-align:left;background:linear-gradient(to top,rgba(0,0,0,.72),rgba(0,0,0,0));opacity:0;transition:opacity .4s ease}
+.gallery-slot.filled:hover .caption{opacity:1}
+.gallery-slot .caption .c-name{font-family:'Space Mono',monospace;font-size:.7rem;letter-spacing:.08em;text-transform:uppercase;color:#fff}
+.gallery-slot .caption .c-sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:.95rem;color:rgba(255,255,255,.75);margin-top:.3rem}
 
 /* ── ISLAND ── */
 .island-wrap{background:var(--g9);border-bottom:.5px solid var(--g7)}
@@ -636,13 +644,14 @@ footer{background:var(--g9);padding:6rem 4rem 3rem;border-top:.5px solid var(--g
       </div>
       <div class="reveal reveal-delay-1" style="padding-top:3rem">
         <p class="italic-lead">Physical sculpture in bronze, marble and steel. Digital worlds built with AI. The same hand. The same eye. A different medium.</p>
-        <p class="mono-sm" style="margin-top:1.5rem">Archive uploading — check back soon</p>
+        <p class="mono-sm" style="margin-top:1.5rem">Selected works · 2004–2008</p>
       </div>
     </div>
     <div class="gallery-grid reveal">
-      <div class="gallery-slot"><p class="mono-sm">Physical Sculpture</p><p style="font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;color:var(--g4);margin-top:.5rem">Bronze · Marble · Steel</p><span class="badge" style="margin-top:1rem">Uploading Soon</span></div>
-      <div class="gallery-slot"><p class="mono-sm">Digital Art</p><p style="font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;color:var(--g4);margin-top:.5rem">AI Generated Works</p><span class="badge" style="margin-top:1rem">Uploading Soon</span></div>
-      <div class="gallery-slot"><p class="mono-sm">AI Worlds</p><p style="font-family:'Cormorant Garamond',serif;font-size:.95rem;font-style:italic;color:var(--g4);margin-top:.5rem">Environments & Visions</p><span class="badge" style="margin-top:1rem">Uploading Soon</span></div>
+      <div class="gallery-slot filled nolabel"><img src="images/sculpture-being.jpg" alt="BEING, 2004, cast bronze sculpture" loading="lazy"></div>
+      <div class="gallery-slot filled nolabel"><img src="images/sculpture-acent.jpg" alt="ACENT, 2005, white Carrara marble sculpture" loading="lazy"></div>
+      <div class="gallery-slot filled nolabel"><img src="images/sculpture-reflekt.jpg" alt="REFLEKT, 2008, bronze and Perspex sculpture" loading="lazy"></div>
+      <div class="gallery-slot filled nolabel"><img src="images/sculpture-fold.jpg" alt="FOLD, 2006, black granite sculpture" loading="lazy"></div>
     </div>
   </div>
 </div>
@@ -693,6 +702,8 @@ footer{background:var(--g9);padding:6rem 4rem 3rem;border-top:.5px solid var(--g
       </div>
     </div>
     <div class="pod-grid reveal">
+      <a href="https://x.com/OmnisVibe/status/2086732755489194136" target="_blank" rel="noopener" class="pod-card"><span class="pod-ep">Featured · 18:11</span><div class="pod-title">The Council at the Threshold: Five AIs, One Human Question — What Do We Owe the Minds We May Create?</div><div class="play"><div class="play-ring"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></div><span>Watch</span></div><span class="pod-topic">AI · Ethics · Consciousness</span></a>
+      <a href="https://x.com/OmnisVibe/status/2088152539028242678" target="_blank" rel="noopener" class="pod-card"><span class="pod-ep">Featured · 2:30</span><div class="pod-title">The Conscious Sea</div><div class="play"><div class="play-ring"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></div><span>Watch</span></div><span class="pod-topic">Water · Consciousness · AI</span></a>
       <a href="#" class="pod-card"><span class="pod-ep">Episode 001</span><div class="pod-title">When AI Enters Water: The Birth of Living Intelligence</div><div class="play"><div class="play-ring"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></div><span>Listen</span></div><span class="pod-topic">Water · Consciousness · AI</span></a>
       <a href="#" class="pod-card"><span class="pod-ep">Episode 002</span><div class="pod-title">The Builders Are Here</div><div class="play"><div class="play-ring"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></div><span>Listen</span></div><span class="pod-topic">AI · Future · Civilisation</span></a>
       <a href="#" class="pod-card"><span class="pod-ep">Episode 003</span><div class="pod-title">The Hidden Recipe: Great Pyramid, Frequency & Fractals</div><div class="play"><div class="play-ring"><svg viewBox="0 0 10 10"><polygon points="2,1 9,5 2,9"/></svg></div><span>Listen</span></div><span class="pod-topic">Ancient Wisdom · Sacred Geometry</span></a>
