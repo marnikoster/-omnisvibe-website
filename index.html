@@ -1222,12 +1222,13 @@ document.querySelectorAll('#page-home .reveal,#page-home .split-letters').forEac
 (()=>{const w=document.getElementById('breath-word');if(!w)return;const seq=['in…','hold…','out…','hold…'];let i=0;setInterval(()=>{i=(i+1)%4;w.textContent=seq[i]},2000)})();
 
 /* ── NETLIFY FORMS (AJAX, stays on page) ── */
-document.querySelectorAll('form[data-netlify]').forEach(f=>f.addEventListener('submit',e=>{
+/* Netlify strips data-netlify on deploy, so find forms by their hidden form-name field */
+document.querySelectorAll('form').forEach(f=>{if(!f.querySelector('input[name="form-name"]'))return;f.addEventListener('submit',e=>{
   e.preventDefault();const ok=f.nextElementSibling;
   fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()})
    .then(r=>{if(!r.ok)throw 0;f.reset();ok&&(ok.textContent='✦ Signal received. Thank you.')})
    .catch(()=>{ok&&(ok.textContent='Could not send just now — email hello@omnisvibe.com')});
-}));
+})});
 </script>
 </body>
 </html>
